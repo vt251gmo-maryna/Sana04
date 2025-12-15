@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.AssemblyInfo.cs
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\C#\Sana04\Sana04\bin\Debug\net8.0\Sana04.exe
+C:\Users\User\Desktop\C#\Sana04\Sana04\bin\Debug\net8.0\Sana04.deps.json
+C:\Users\User\Desktop\C#\Sana04\Sana04\bin\Debug\net8.0\Sana04.runtimeconfig.json
+C:\Users\User\Desktop\C#\Sana04\Sana04\bin\Debug\net8.0\Sana04.dll
+C:\Users\User\Desktop\C#\Sana04\Sana04\bin\Debug\net8.0\Sana04.pdb
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.dll
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\refint\Sana04.dll
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.pdb
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\Sana04.genruntimeconfig.cache
+C:\Users\User\Desktop\C#\Sana04\Sana04\obj\Debug\net8.0\ref\Sana04.dll
